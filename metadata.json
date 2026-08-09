@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio & macOS Studio",
+  "description": "An interactive tech-centric developer portfolio featuring macOS window frames, project engineering showcases, skills matrix, resume access, and direct contact portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
