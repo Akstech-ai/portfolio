@@ -15,7 +15,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects, onSe
   const [searchQuery, setSearchQuery] = useState('');
   const [modalProject, setModalProject] = useState<Project | null>(null);
 
-  const categories = ['All', 'AI Systems', 'AI Health', 'Full Stack'];
+  const categories = ['All', 'Mobile', 'Full Stack', 'AI / LLM'];
 
   const filteredProjects = projects.filter((p) => {
     const matchesCategory = selectedCategory === 'All' || p.category === selectedCategory;

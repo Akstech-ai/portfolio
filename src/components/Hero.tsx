@@ -15,9 +15,9 @@ export const Hero: React.FC<HeroProps> = ({ profile, onOpenContact, onOpenResume
 const developer = {
   name: "${profile.name}",
   role: "${profile.title}",
-  specialization: "${profile.secondaryTitle}",
-  stack: ["TypeScript", "Next.js", "Node.js", "FastAPI", "Gemini API"],
-  architecture: "Multi-provider Fallbacks & Grounded RAG",
+  tagline: "${profile.secondaryTitle}",
+  stack: ["React Native", "Expo", "React 19", "Next.js", "Supabase", "TypeScript"],
+  architecture: "End-to-End Production Apps (Mobile & Web)",
   status: "${profile.status}",
   getAvailability: () => true
 };`;
@@ -69,15 +69,15 @@ const developer = {
           <div className="grid grid-cols-3 gap-3 p-4 rounded-2xl bg-slate-900/80 border border-slate-800 font-mono">
             <div>
               <p className="text-sm sm:text-base font-black text-cyan-400">Self-Taught</p>
-              <p className="text-[11px] text-slate-400">&lt;8 Months Focus</p>
+              <p className="text-[11px] text-slate-400">Independent Shipper</p>
             </div>
             <div>
-              <p className="text-sm sm:text-base font-black text-purple-400">Reliability</p>
-              <p className="text-[11px] text-slate-400">AI Systems</p>
+              <p className="text-sm sm:text-base font-black text-purple-400">Full-Stack</p>
+              <p className="text-[11px] text-slate-400">Mobile & Web Apps</p>
             </div>
             <div>
               <p className="text-sm sm:text-base font-black text-emerald-400">Remote</p>
-              <p className="text-[11px] text-slate-400">{profile.status}</p>
+              <p className="text-[11px] text-slate-400">Open to Roles</p>
             </div>
           </div>
 

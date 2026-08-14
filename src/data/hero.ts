@@ -3,17 +3,19 @@ import { DeveloperProfile } from '../types';
 export const developerProfile: DeveloperProfile = {
   name: "Aryan Singh",
   handle: "aryan-singh",
-  title: "Full-Stack Engineer",
-  secondaryTitle: "AI Systems Reliability",
-  tagline: "Building resilient AI systems with provider fallbacks, output validation, and defensive engineering.",
-  bio: "Self-taught Full-Stack Engineer focused on AI Systems Reliability. Building production-ready software designed for failure cases, grounded responses, and robust fallback architectures.",
-  aboutMe: "I am a self-taught engineer who learned independently. I build production-ready systems with a strict focus on AI system reliability, designing for failure before success and employing a rigorous root-cause analysis mindset.",
-  engineeringPhilosophy: "I design for the failure case before the success case. I build resilient AI systems using provider fallbacks, validation, and defensive engineering rather than assuming every API call succeeds.",
+  title: "Full-Stack & React Native Developer",
+  secondaryTitle: "Self-Taught • Production Shipping",
+  tagline: "Architecting, building, and shipping production-grade mobile and web applications independently.",
+  bio: "Self-taught full-stack and React Native developer with hands-on experience architecting, building, and shipping production-grade mobile and web applications independently across the complete development lifecycle.",
+  aboutMe: "I am a self-taught full-stack and React Native developer. I independently build and ship production software across the entire development lifecycle: UI, backend, auth, real-time systems, AI/LLM integration, payments, deployment, and analytics. Experienced with Supabase (PostgreSQL + RLS), Firebase, Expo EAS Build, RevenueCat paywalls, and Vercel CI/CD.",
+  professionalSummary: "Self-taught full-stack and React Native developer with hands-on experience architecting, building, and shipping production-grade mobile and web applications independently. Proficient across the complete development lifecycle: UI, backend, auth, real-time systems, AI/LLM integration, payments, deployment, and analytics. Experienced with Supabase (PostgreSQL + RLS), Firebase, Expo EAS Build, RevenueCat paywalls, and Vercel CI/CD. Seeking a flexible remote internship or junior role with a product-focused startup to contribute immediately while continuing independent development.",
+  engineeringPhilosophy: "I build end-to-end production software independently — from intuitive UI and database-level security with Row Level Security (RLS) to real-time events, subscription paywalls, and reliable LLM pipelines.",
   location: "Noida, Delhi NCR, India",
   email: "aryan.builds.stuff@gmail.com",
   githubUrl: "https://github.com/Aryan-dev017",
   linkedinUrl: "https://linkedin.com/in/aryan-singh-builds",
   avatarUrl: "https://avatars.githubusercontent.com/u/235355419?v=4",
-  status: "Remote • Immediate Start",
-  resumeUrl: "https://github.com/Aryan-dev017/rag-qa-agent"
+  status: "Open to Remote Internship / Junior Roles (Immediate)",
+  resumeUrl: "https://htmlpreview.github.io/?https://gist.githubusercontent.com/Aryan-dev017/f2a1024012f6c65c8202d7cf0ee5dc07/raw/aryan-singh-resume.html",
+  interests: ["AI Systems", "Product Engineering", "Developer Tooling", "Indie SaaS"]
 };

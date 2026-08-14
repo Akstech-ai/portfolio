@@ -20,7 +20,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ profile }) => {
           About {profile.name}
         </h2>
         <p className="text-sm text-slate-400 font-mono">
-          Full-Stack Engineer specializing in AI Systems Reliability & Defensive System Architecture.
+          {profile.title} • {profile.secondaryTitle}
         </p>
       </div>
 
@@ -41,7 +41,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ profile }) => {
                 />
                 <div>
                   <h3 className="text-xl font-bold text-white font-sans">{profile.name}</h3>
-                  <p className="text-xs font-mono text-cyan-400">{profile.title} • {profile.secondaryTitle}</p>
+                  <p className="text-xs font-mono text-cyan-400">{profile.title}</p>
                   <p className="text-[11px] font-mono text-slate-400">{profile.location}</p>
                 </div>
               </div>
@@ -69,19 +69,19 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ profile }) => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono">
                   <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Multi-Provider Fallback Design</span>
+                    <span>React Native & Expo EAS Build</span>
                   </div>
                   <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Constrained LLM Output Validation</span>
+                    <span>Full-Stack Web (React 19 & Next.js)</span>
                   </div>
                   <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Grounded RAG & Vector Search</span>
+                    <span>Supabase PostgreSQL + RLS Security</span>
                   </div>
                   <div className="p-2.5 rounded-xl bg-slate-900 border border-slate-800 flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Full-Stack Next.js & Node APIs</span>
+                    <span>AI / LLM Integration & Pipelines</span>
                   </div>
                 </div>
               </div>
@@ -99,22 +99,22 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ profile }) => {
 
             <div className="space-y-3">
               <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
-                <p className="text-slate-400 text-[10px]">INDEPENDENT LEARNER</p>
+                <p className="text-slate-400 text-[10px]">SELF-TAUGHT DEVELOPER</p>
                 <p className="text-slate-200 font-sans font-medium text-xs">
-                  Mastered modern full-stack & AI systems in &lt;8 months through hands-on production builds.
+                  Independent study across React Native, full-stack web, and AI systems via documentation, open-source, and production shipping.
                 </p>
               </div>
 
               <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
-                <p className="text-slate-400 text-[10px]">CORE FOCUS</p>
+                <p className="text-slate-400 text-[10px]">END-TO-END SHIPPER</p>
                 <p className="text-slate-200 font-sans font-medium text-xs">
-                  Designing resilient AI architectures that handle API failovers, hallucinations, and edge cases.
+                  Proficient across UI, backend, auth, real-time events, subscription paywalls, crash telemetry, and automated CI/CD.
                 </p>
               </div>
 
               <div className="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 space-y-1">
                 <p className="font-bold flex items-center gap-1 text-xs">
-                  <Award className="w-4 h-4 text-emerald-400" /> Availability
+                  <Award className="w-4 h-4 text-emerald-400" /> Current Status
                 </p>
                 <p className="text-[11px] font-sans text-slate-300">
                   {profile.status}

@@ -6,6 +6,7 @@ export interface DeveloperProfile {
   tagline: string;
   bio: string;
   aboutMe: string;
+  professionalSummary: string;
   engineeringPhilosophy: string;
   location: string;
   email: string;
@@ -14,6 +15,7 @@ export interface DeveloperProfile {
   avatarUrl: string;
   status: string;
   resumeUrl: string;
+  interests?: string[];
 }
 
 export interface ChallengeItem {
@@ -30,7 +32,7 @@ export interface Project {
   technologiesUsed: string[];
   challenges: ChallengeItem[];
   architectureOverview?: string;
-  category: 'AI Systems' | 'AI Health' | 'Full Stack' | 'All';
+  category: 'Mobile' | 'Full Stack' | 'AI / LLM' | 'All';
   tags: string[];
   stars?: number;
   forks?: number;
@@ -50,5 +52,5 @@ export interface Project {
 
 export interface Skill {
   name: string;
-  category: string;
+  category: 'Mobile' | 'Web' | 'Backend' | 'AI / LLM' | 'Auth & Payments' | 'DevOps & Monitoring' | 'Languages';
 }

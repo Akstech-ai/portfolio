@@ -3,7 +3,19 @@ import { skillsData } from '../data/skills';
 import { Skill } from '../types';
 import { MacWindow } from './MacWindow';
 import { CodeEditor } from './CodeEditor';
-import { Code, Cpu, Server, Terminal, Sparkles } from 'lucide-react';
+import { 
+  Code, 
+  Cpu, 
+  Server, 
+  Terminal, 
+  Sparkles, 
+  Smartphone, 
+  Globe, 
+  Bot, 
+  ShieldCheck, 
+  Activity,
+  Layers
+} from 'lucide-react';
 
 export const SkillsSection: React.FC = () => {
   // Group skills by category
@@ -12,10 +24,14 @@ export const SkillsSection: React.FC = () => {
   const [selectedSkill, setSelectedSkill] = useState<Skill>(skillsData[0]);
 
   const getIconForCategory = (category: string) => {
-    if (category.includes('Frontend')) return <Cpu className="w-4 h-4 text-purple-400" />;
+    if (category.includes('Mobile')) return <Smartphone className="w-4 h-4 text-cyan-400" />;
+    if (category.includes('Web')) return <Globe className="w-4 h-4 text-purple-400" />;
     if (category.includes('Backend')) return <Server className="w-4 h-4 text-emerald-400" />;
-    if (category.includes('AI')) return <Sparkles className="w-4 h-4 text-amber-400" />;
-    return <Code className="w-4 h-4 text-cyan-400" />;
+    if (category.includes('AI')) return <Bot className="w-4 h-4 text-amber-400" />;
+    if (category.includes('Auth')) return <ShieldCheck className="w-4 h-4 text-blue-400" />;
+    if (category.includes('DevOps') || category.includes('Monitoring')) return <Activity className="w-4 h-4 text-rose-400" />;
+    if (category.includes('Languages')) return <Terminal className="w-4 h-4 text-cyan-300" />;
+    return <Layers className="w-4 h-4 text-cyan-400" />;
   };
 
   const getCodeSample = (skillName: string) => {
